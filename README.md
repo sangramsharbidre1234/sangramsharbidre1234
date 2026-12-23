@@ -66,7 +66,7 @@ A full-stack restaurant reservation application built using MongoDB, Express.js,
 
 ### 🎓 Education
 
-**B.E. Electronics Engineering**
+**B.E. Electronics & Computer science Engineering**
 
 Shah & Anchor Kutchhi Engineering College, Mumbai.
 
