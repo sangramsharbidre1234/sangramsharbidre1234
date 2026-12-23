@@ -1,58 +1,66 @@
-# Hi, I'm Sangram Sharbidre 👋
+# 👋 Hi, I'm Sangram Sharbidre
 
-### Full Stack Developer | React.js | Node.js | MERN Stack
+### 💻 Full Stack Developer | React.js | Node.js | MERN Stack
 
-I'm a Software Developer from Mumbai, India, interested in building practical web applications that solve real-world problems.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React.js+%7C+Node.js+Developer;Building+Real+World+Projects;Learning+and+Growing+Every+Day" />
+</p>
 
-I enjoy turning ideas into working products, developing user-friendly interfaces, building backend APIs, and working with databases.
+I'm a Software Developer from Mumbai, India 🇮🇳
 
-Currently improving my skills in Full Stack Development and building projects that can make a positive impact.
-
----
-
-## 🚀 About Me
-
-- 💻 Interested in Full Stack Web Development.
-- ⚛️ Working with React.js and Node.js.
-- 🔧 Learning backend architecture and REST APIs.
-- 🗄️ Working with MongoDB and MySQL.
-- 🌱 Building real-world projects and improving my coding skills.
-- 📍 Based in Mumbai, India.
+I enjoy turning ideas into working applications, developing backend APIs and building useful web solutions.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Toolbox
 
-**Frontend**
-- React.js
-- JavaScript
-- TypeScript
-- Tailwind CSS
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+</p>
 
-**Backend**
-- Node.js
-- Express.js
-- REST APIs
+<p>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
+</p>
 
-**Database**
-- MongoDB
-- MySQL
-- SQLite
+<p>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
 
-**Tools**
-- Git & GitHub
-- Postman
-- VS Code / Zed
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Zed-084CCF?style=for-the-badge"/>
+</p>
+
+---
+
+## 🎯 Right Now
+
+- 🚀 Building real-world full-stack applications.
+- ⚛️ Improving my React.js and JavaScript skills.
+- 🔧 Learning backend development with Node.js and Express.js.
+- 🗄️ Working with MongoDB, MySQL and REST APIs.
+- 🌍 Developing CleanBharat – a civic issue reporting platform.
+- 💼 Looking for Software Developer / React.js Developer opportunities.
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Links |
-|---|---|---|
-| 🌍 CleanBharat | Citizen-powered civic platform for reporting garbage and civic infrastructure problems, with complaint escalation. | Coming Soon |
-| 🍽️ MERN Restaurant Reservation | Full-stack restaurant reservation application built using MongoDB, Express, React and Node.js. | [Source Code](https://github.com/sangramsharbidre1234/MERN-Restaurant-Reservation) |
-| 💻 Firstrow | Full-stack venue discovery application with a Next.js frontend and Node.js backend. | Coming Soon |
+### 🌍 CleanBharat
+A citizen-powered civic platform to report garbage and infrastructure issues, track complaints and escalate unresolved problems.
+
+### 🍽️ MERN Restaurant Reservation
+A full-stack restaurant reservation application built using MongoDB, Express.js, React.js and Node.js.
 
 ---
 
@@ -60,32 +68,43 @@ Currently improving my skills in Full Stack Development and building projects th
 
 **Full Stack Development Intern – Technoworld Software**
 
-July 2024 – December 2024
+📅 July 2024 – December 2024
 
-- Worked on Full Stack Development learning and practical implementation.
-- Gained exposure to web application development.
+- Practical exposure to full-stack development.
+- Worked on web application development concepts.
 
 ---
 
 ## 🎓 Education
 
-**B.E. – Electronics Engineering**  
-Shah & Anchor Kutchhi Engineering College
+**B.E. Electronics Engineering**
+
+Shah & Anchor Kutchhi Engineering College, Mumbai.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sangramsharbidre1234&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sangramsharbidre1234&layout=compact&theme=tokyonight)
-
----
-
-## 🤝 Connect With Me
-
-- GitHub: [@sangramsharbidre1234](https://github.com/sangramsharbidre1234)
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=sangramsharbidre1234&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sangramsharbidre1234&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 🤝 Find Me
+
+<p>
+<a href="https://github.com/sangramsharbidre1234">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+</p>
+
+---
+
+<p align="center">
+<strong>⭐ Keep Learning | Keep Building | Keep Growing 🚀</strong>
+</p>
